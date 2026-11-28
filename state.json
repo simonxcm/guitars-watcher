@@ -433,10 +433,6 @@
   }
  },
  "last_check": "2026-11-28",
- "failures": {
-  "italie-musique": 1
- },
- "errors": {
-  "italie-musique": "2026-11-28: HTTP Error 403: Forbidden"
- }
+ "failures": {},
+ "errors": {}
 }
