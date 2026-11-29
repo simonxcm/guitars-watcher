@@ -433,10 +433,6 @@
   }
  },
  "last_check": "2026-11-29",
- "failures": {
-  "italie-musique": 1
- },
- "errors": {
-  "italie-musique": "2026-11-29: HTTP Error 429: Too Many Requests"
- }
+ "failures": {},
+ "errors": {}
 }
