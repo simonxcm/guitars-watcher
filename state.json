@@ -433,6 +433,10 @@
   }
  },
  "last_check": "2026-11-29",
- "failures": {},
- "errors": {}
+ "failures": {
+  "centrale-guitars": 1
+ },
+ "errors": {
+  "centrale-guitars": "2026-11-29: The read operation timed out"
+ }
 }
