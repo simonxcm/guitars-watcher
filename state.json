@@ -58,7 +58,8 @@
    "103691": "GIBSON TB 4 AVEC ETUI DE 1924",
    "135062": "GIBSON HUMMINGBIRD HERITAGE CHERRY SUNBURST",
    "136654": "MARTIN 000-15",
-   "141218": "GIBSON G-45 NATURAL"
+   "141218": "GIBSON G-45 NATURAL",
+   "141757": "GIBSON SJ 200 VINTAGE SUNBURST"
   },
   "hurricane": {
    "406928": "SQUIER CLASSIC VIBE SUNBURST STRATOCASTER 50S (INDONESIA)",
@@ -435,10 +436,6 @@
   }
  },
  "last_check": "2026-12-01",
- "failures": {
-  "italie-musique": 1
- },
- "errors": {
-  "italie-musique": "2026-12-01: HTTP Error 403: Forbidden"
- }
+ "failures": {},
+ "errors": {}
 }
