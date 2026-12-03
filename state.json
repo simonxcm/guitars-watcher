@@ -435,11 +435,11 @@
    "gibson-j-55-natural-de-1976": "Gibson J-55 Natural de 1976"
   }
  },
- "last_check": "2026-12-02",
+ "last_check": "2026-12-03",
  "failures": {
-  "centrale-guitars": 3
+  "centrale-guitars": 4
  },
  "errors": {
-  "centrale-guitars": "2026-12-02: HTTP Error 503: Service Unavailable"
+  "centrale-guitars": "2026-12-03: HTTP Error 503: Service Unavailable"
  }
 }
