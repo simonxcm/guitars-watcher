@@ -437,7 +437,7 @@
  },
  "last_check": "2026-12-03",
  "failures": {
-  "centrale-guitars": 4
+  "centrale-guitars": 5
  },
  "errors": {
   "centrale-guitars": "2026-12-03: HTTP Error 503: Service Unavailable"
