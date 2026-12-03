@@ -210,7 +210,8 @@
    "11572": "Gibson SJ-200 Standard Jumbo 2012 Antique Natural",
    "11544": "Martin J-15 Mahogany Natural 2007",
    "11583": "Gibson J-200 Montana Special Edition Jumbo 1993 Antique Natural 18/36",
-   "11630": "Larrivée J-05 Jumbo 1995 Natural"
+   "11630": "Larrivée J-05 Jumbo 1995 Natural",
+   "11659": "Gibson Hummingbird 2017 Heritage Cherry Sunburst"
   },
   "le-guitarium": {
    "51538": "BOUCHER HG-56 Heritage Goose",
@@ -437,7 +438,7 @@
  },
  "last_check": "2026-12-03",
  "failures": {
-  "centrale-guitars": 6
+  "centrale-guitars": 7
  },
  "errors": {
   "centrale-guitars": "2026-12-03: HTTP Error 503: Service Unavailable"
