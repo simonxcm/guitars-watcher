@@ -289,7 +289,12 @@
    "9413": "EPIPHONE LP STANDARD '50S GOLDTOP 2024",
    "9221": "EPIPHONE HENDRIX LOVE DROPS FLYING V",
    "9229": "GIBSON SG SPECIAL FADED OCCASION 2011",
-   "9414": "EPIPHONE FUTURA LP CUSTOM 2025"
+   "9414": "EPIPHONE FUTURA LP CUSTOM 2025",
+   "9448": "EPIPHONE LP STANDARD PLUSTOP PRO 2019",
+   "9200": "ALHAMBRA 7p Classic // 52mm *813-njpkxt* / Soft Case",
+   "9232": "THE CHILL TREMOLO 2010'S",
+   "9226": "BOSS RC-20 LOOP STATION OCCASION",
+   "9180": "DITTO X4 LOOPER OCCASION"
   },
   "california-music": {
    "5890": "Ibanez F 300 wine red MIJ année 1981",
@@ -377,7 +382,12 @@
    "gibson-les-paul-standard-2002": "Gibson LP Standard + 2002",
    "fender-musicmaster-1978": "Fender Musicmaster 1978",
    "fender-telecaster-1967-2": "Fender Telecaster 1967",
-   "fender-stratocaster-1965-4": "Fender Stratocaster 1965"
+   "fender-stratocaster-1965-4": "Fender Stratocaster 1965",
+   "gibson-les-paul-standard-1973": "Gibson Les Paul Standard 1973",
+   "gibson-les-paul-classic-2000": "Gibson Les Paul Classic + 2000",
+   "gibson-les-paul-standard-1998-2": "Gibson Les Paul Standard 1998",
+   "fender-mustang-5": "Fender Japan Mustang 68 Ri ",
+   "fender-mustang-4": "Fender Japan Mustang 62 Ri "
   },
   "guitar-street": {
    "10976": "Occasion Collings D2H 2014 N°23824",
@@ -440,10 +450,6 @@
   }
  },
  "last_check": "2026-12-04",
- "failures": {
-  "centrale-guitars": 15
- },
- "errors": {
-  "centrale-guitars": "2026-12-04: HTTP Error 503: Service Unavailable"
- }
+ "failures": {},
+ "errors": {}
 }
