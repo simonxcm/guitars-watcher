@@ -59,7 +59,8 @@
    "135062": "GIBSON HUMMINGBIRD HERITAGE CHERRY SUNBURST",
    "136654": "MARTIN 000-15",
    "141218": "GIBSON G-45 NATURAL",
-   "141757": "GIBSON SJ 200 VINTAGE SUNBURST"
+   "141757": "GIBSON SJ 200 VINTAGE SUNBURST",
+   "141824": "MARTIN D1-R"
   },
   "hurricane": {
    "406928": "SQUIER CLASSIC VIBE SUNBURST STRATOCASTER 50S (INDONESIA)",
@@ -440,7 +441,7 @@
  },
  "last_check": "2026-12-04",
  "failures": {
-  "centrale-guitars": 14
+  "centrale-guitars": 15
  },
  "errors": {
   "centrale-guitars": "2026-12-04: HTTP Error 503: Service Unavailable"
