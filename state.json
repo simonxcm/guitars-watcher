@@ -96,7 +96,11 @@
    "408105": "TAYLOR 150E + HOUSSE",
    "408104": "TAYLOR GS MINI KOA PLUS",
    "408365": "IBANEZ 2350 1976 (EX-JOHN)",
-   "408361": "GIBSON LES PAUL JUNIOR VINTAGE TOBACCO BURST"
+   "408361": "GIBSON LES PAUL JUNIOR VINTAGE TOBACCO BURST",
+   "408500": "GIBSON LES PAUL STUDIO FADED 2011 + CASE NON ORIGINAL",
+   "408495": "BURNY SG 55 + ETUI",
+   "408494": "SQUIER STRAT JAPAN MID 80' + HOUSSE",
+   "408493": "FENDER STRAT VINTAGE 54' RELIC + ETUI"
   },
   "galerie-casanova": {
    "21556": "MARTIN 0-16NY 1970",
@@ -449,7 +453,11 @@
    "gibson-j-55-natural-de-1976": "Gibson J-55 Natural de 1976"
   }
  },
- "last_check": "2026-12-04",
- "failures": {},
- "errors": {}
+ "last_check": "2026-12-05",
+ "failures": {
+  "italie-musique": 1
+ },
+ "errors": {
+  "italie-musique": "2026-12-05: HTTP Error 429: Too Many Requests"
+ }
 }
