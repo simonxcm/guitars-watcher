@@ -456,11 +456,7 @@
    "gibson-j-55-natural-de-1976": "Gibson J-55 Natural de 1976"
   }
  },
- "last_check": "2026-12-05",
- "failures": {
-  "italie-musique": 1
- },
- "errors": {
-  "italie-musique": "2026-12-05: HTTP Error 429: Too Many Requests"
- }
+ "last_check": "2026-12-06",
+ "failures": {},
+ "errors": {}
 }
