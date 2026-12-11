@@ -100,7 +100,8 @@
    "408500": "GIBSON LES PAUL STUDIO FADED 2011 + CASE NON ORIGINAL",
    "408495": "BURNY SG 55 + ETUI",
    "408494": "SQUIER STRAT JAPAN MID 80' + HOUSSE",
-   "408493": "FENDER STRAT VINTAGE 54' RELIC + ETUI"
+   "408493": "FENDER STRAT VINTAGE 54' RELIC + ETUI",
+   "408505": "GRETSCH G5700 LAP STEEL AVEC HOUSSE"
   },
   "galerie-casanova": {
    "21556": "MARTIN 0-16NY 1970",
@@ -463,7 +464,7 @@
    "gibson-j-55-natural-de-1976": "Gibson J-55 Natural de 1976"
   }
  },
- "last_check": "2026-12-10",
+ "last_check": "2026-12-11",
  "failures": {},
  "errors": {}
 }
