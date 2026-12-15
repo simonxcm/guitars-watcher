@@ -466,14 +466,11 @@
    "martin-00-17-natural-de-1955": "Martin 00-17 Natural de 1955",
    "gibson-lg-o-natural-de-1964": "Gibson LG-O Natural de 1964",
    "gibson-j-55-natural-de-1976": "Gibson J-55 Natural de 1976",
-   "eko-ranger-xii-honey-sunburst-de-1970": "EKO Ranger XII Honey Sunburst de 1970"
+   "eko-ranger-xii-honey-sunburst-de-1970": "EKO Ranger XII Honey Sunburst de 1970",
+   "washburn-limited-edition-d97ltd-de-1997": "Washburn Limited Edition D97LTD de 1997"
   }
  },
  "last_check": "2026-12-15",
- "failures": {
-  "guitare-collection": 1
- },
- "errors": {
-  "guitare-collection": "2026-12-15: <urlopen error timed out>"
- }
+ "failures": {},
+ "errors": {}
 }
