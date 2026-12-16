@@ -471,6 +471,12 @@
   }
  },
  "last_check": "2026-12-16",
- "failures": {},
- "errors": {}
+ "failures": {
+  "hurricane": 1,
+  "guitare-collection": 1
+ },
+ "errors": {
+  "hurricane": "2026-12-16: <urlopen error timed out>",
+  "guitare-collection": "2026-12-16: <urlopen error timed out>"
+ }
 }
