@@ -226,7 +226,8 @@
    "11662": "Martin D-15M Mahogany Natural 2011",
    "11575": "Martin D-1 Natural 2010",
    "11701": "Martin OM-1GT Natural 2012",
-   "11730": "Fender Newporter Pro Custom Shop 2014 Natural"
+   "11730": "Fender Newporter Pro Custom Shop 2014 Natural",
+   "11729": "Martin 000-18 Custom Shop 2015 Natural"
   },
   "le-guitarium": {
    "51538": "BOUCHER HG-56 Heritage Goose",
@@ -472,6 +473,10 @@
   }
  },
  "last_check": "2026-12-17",
- "failures": {},
- "errors": {}
+ "failures": {
+  "guitare-collection": 1
+ },
+ "errors": {
+  "guitare-collection": "2026-12-17: <urlopen error timed out>"
+ }
 }
