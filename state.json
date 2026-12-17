@@ -225,7 +225,8 @@
    "11547": "Epiphone EJ-160E John Lennon Signature 1999 Vintage Sunburst",
    "11662": "Martin D-15M Mahogany Natural 2011",
    "11575": "Martin D-1 Natural 2010",
-   "11701": "Martin OM-1GT Natural 2012"
+   "11701": "Martin OM-1GT Natural 2012",
+   "11730": "Fender Newporter Pro Custom Shop 2014 Natural"
   },
   "le-guitarium": {
    "51538": "BOUCHER HG-56 Heritage Goose",
@@ -470,7 +471,7 @@
    "washburn-limited-edition-d97ltd-de-1997": "Washburn Limited Edition D97LTD de 1997"
   }
  },
- "last_check": "2026-12-16",
+ "last_check": "2026-12-17",
  "failures": {},
  "errors": {}
 }
