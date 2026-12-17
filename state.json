@@ -472,6 +472,10 @@
   }
  },
  "last_check": "2026-12-17",
- "failures": {},
- "errors": {}
+ "failures": {
+  "guitare-collection": 1
+ },
+ "errors": {
+  "guitare-collection": "2026-12-17: <urlopen error timed out>"
+ }
 }
