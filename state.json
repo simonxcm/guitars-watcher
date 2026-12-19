@@ -475,14 +475,6 @@
   }
  },
  "last_check": "2026-12-19",
- "failures": {
-  "hurricane": 1,
-  "galerie-casanova": 1,
-  "guitare-collection": 1
- },
- "errors": {
-  "hurricane": "2026-12-19: <urlopen error timed out>",
-  "galerie-casanova": "2026-12-19: HTTP Error 503: Service Unavailable",
-  "guitare-collection": "2026-12-19: <urlopen error timed out>"
- }
+ "failures": {},
+ "errors": {}
 }
