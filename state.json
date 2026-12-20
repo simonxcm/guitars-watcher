@@ -474,11 +474,7 @@
    "washburn-limited-edition-d97ltd-de-1997": "Washburn Limited Edition D97LTD de 1997"
   }
  },
- "last_check": "2026-12-19",
- "failures": {
-  "guitare-collection": 1
- },
- "errors": {
-  "guitare-collection": "2026-12-19: <urlopen error timed out>"
- }
+ "last_check": "2026-12-20",
+ "failures": {},
+ "errors": {}
 }
