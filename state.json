@@ -229,7 +229,8 @@
    "11730": "Fender Newporter Pro Custom Shop 2014 Natural",
    "11729": "Martin 000-18 Custom Shop 2015 Natural",
    "11736": "Fender PM-3C Paramount 2017 Natural",
-   "11745": "Gibson J-200 Jumbo 1992 Vintage Sunburst"
+   "11745": "Gibson J-200 Jumbo 1992 Vintage Sunburst",
+   "11753": "Gibson J-180 Everly Brothers 1996 Ebony"
   },
   "le-guitarium": {
    "51538": "BOUCHER HG-56 Heritage Goose",
@@ -475,11 +476,7 @@
    "washburn-limited-edition-d97ltd-de-1997": "Washburn Limited Edition D97LTD de 1997"
   }
  },
- "last_check": "2026-12-22",
- "failures": {
-  "guitare-collection": 2
- },
- "errors": {
-  "guitare-collection": "2026-12-22: <urlopen error timed out>"
- }
+ "last_check": "2026-12-23",
+ "failures": {},
+ "errors": {}
 }
