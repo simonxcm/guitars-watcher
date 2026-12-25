@@ -481,14 +481,6 @@
   }
  },
  "last_check": "2026-12-25",
- "failures": {
-  "galerie-casanova": 1,
-  "italie-musique": 1,
-  "guitare-collection": 1
- },
- "errors": {
-  "galerie-casanova": "2026-12-25: HTTP Error 503: Service Unavailable",
-  "italie-musique": "2026-12-25: HTTP Error 429: Too Many Requests",
-  "guitare-collection": "2026-12-25: <urlopen error timed out>"
- }
+ "failures": {},
+ "errors": {}
 }
