@@ -234,7 +234,8 @@
    "11729": "Martin 000-18 Custom Shop 2015 Natural",
    "11736": "Fender PM-3C Paramount 2017 Natural",
    "11745": "Gibson J-200 Jumbo 1992 Vintage Sunburst",
-   "11753": "Gibson J-180 Everly Brothers 1996 Ebony"
+   "11753": "Gibson J-180 Everly Brothers 1996 Ebony",
+   "11754": "Maton The Messiah EM100 808C Natural 2025"
   },
   "le-guitarium": {
    "51538": "BOUCHER HG-56 Heritage Goose",
@@ -483,7 +484,7 @@
  },
  "last_check": "2026-12-29",
  "failures": {
-  "hurricane": 5
+  "hurricane": 6
  },
  "errors": {
   "hurricane": "2026-12-29: nothing listed at all, has the website changed?"
