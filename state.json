@@ -481,6 +481,10 @@
   }
  },
  "last_check": "2026-12-29",
- "failures": {},
- "errors": {}
+ "failures": {
+  "hurricane": 1
+ },
+ "errors": {
+  "hurricane": "2026-12-29: nothing listed at all, has the website changed?"
+ }
 }
