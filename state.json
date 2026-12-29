@@ -416,7 +416,8 @@
    "greco-pb700-1978": "Greco PB700 1978",
    "gibson-sg-std-2004-ch": "Gibson SG STD 2004",
    "gibson-les-paul-custom-2007": "Gibson Les Paul Custom 2007",
-   "gibson-les-paul-std-2004": "Gibson Les Paul STD + 2004"
+   "gibson-les-paul-std-2004": "Gibson Les Paul STD + 2004",
+   "gibson-tal-farlow-2001": "Gibson Tal Farlow 2001"
   },
   "guitar-street": {
    "10976": "Occasion Collings D2H 2014 N°23824",
@@ -482,7 +483,7 @@
  },
  "last_check": "2026-12-29",
  "failures": {
-  "hurricane": 2
+  "hurricane": 3
  },
  "errors": {
   "hurricane": "2026-12-29: nothing listed at all, has the website changed?"
