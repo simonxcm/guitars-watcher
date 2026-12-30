@@ -482,11 +482,11 @@
    "washburn-limited-edition-d97ltd-de-1997": "Washburn Limited Edition D97LTD de 1997"
   }
  },
- "last_check": "2026-12-29",
+ "last_check": "2026-12-30",
  "failures": {
-  "hurricane": 6
+  "hurricane": 7
  },
  "errors": {
-  "hurricane": "2026-12-29: nothing listed at all, has the website changed?"
+  "hurricane": "2026-12-30: nothing listed at all, has the website changed?"
  }
 }
