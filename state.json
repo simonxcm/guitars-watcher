@@ -484,11 +484,9 @@
  },
  "last_check": "2026-12-30",
  "failures": {
-  "hurricane": 12,
-  "guitare-collection": 1
+  "hurricane": 13
  },
  "errors": {
-  "hurricane": "2026-12-30: nothing listed at all, has the website changed?",
-  "guitare-collection": "2026-12-30: <urlopen error timed out>"
+  "hurricane": "2026-12-30: nothing listed at all, has the website changed?"
  }
 }
