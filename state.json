@@ -418,7 +418,8 @@
    "gibson-sg-std-2004-ch": "Gibson SG STD 2004",
    "gibson-les-paul-custom-2007": "Gibson Les Paul Custom 2007",
    "gibson-les-paul-std-2004": "Gibson Les Paul STD + 2004",
-   "gibson-tal-farlow-2001": "Gibson Tal Farlow 2001"
+   "gibson-tal-farlow-2001": "Gibson Tal Farlow 2001",
+   "greco-thunderbird-1987": "Greco Thunderbird 1987"
   },
   "guitar-street": {
    "10976": "Occasion Collings D2H 2014 N°23824",
@@ -484,7 +485,7 @@
  },
  "last_check": "2026-12-31",
  "failures": {
-  "hurricane": 20
+  "hurricane": 21
  },
  "errors": {
   "hurricane": "2026-12-31: nothing listed at all, has the website changed?"
